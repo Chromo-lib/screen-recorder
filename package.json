@@ -24,7 +24,7 @@
     "@babel/preset-react": "^7.18.6",
     "@rollup/plugin-alias": "^3.1.9",
     "@rollup/plugin-babel": "^6.0.0",
-    "@rollup/plugin-commonjs": "^22.0.2",
+    "@rollup/plugin-commonjs": "^29.1.0",
     "@rollup/plugin-node-resolve": "^13.3.0",
     "babel-preset-preact": "^2.0.0",
     "postcss": "^8.4.17",
